@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt_br">
 
 <head>
   <meta charset="UTF-8">
@@ -19,23 +19,17 @@
     <h1 class="main-title">Cole a URL para ser encurtada</h1>
     <div class="main-actions">
       <div class="main-actions__short">
-        <input type="text" placeholder="Cole um link para encurtar">
-        <button id="btn" class="main-actions__btn">Encurtar</button>
+        <input type="text" id="long-url" placeholder="Cole um link para encurtar">
+        <button id="btn_short" class="main-actions__btn">Encurtar</button>
       </div>
       <div class="main-actions__copy">
-        <h2>Sua URL encurtada</h2>
+        <!-- <h2>Sua URL encurtada</h2> -->
         <div class="main-action__url"> 
-          <input type="text" readonly>
-          <button id="btn" class="main-actions__btn">Copiar URL <i class='bx  bx-copy'    ></i> </button>
+          <input type="text" readonly id="short-url"/>
+          <button id="btn_copy" class="main-actions__btn btn_copy">Copiar URL <i class='bx  bx-copy'    ></i> </button>
         </div>
       </div>
     </div>
-
-    <!-- <div class="main-actions">
-      <input type="text" readonly>
-      <button id="btn_copiar" class="main-actions__btn">Copiar</button>
-    </div> -->
-
 
     <div class="main-paragraph__desciption">
       <p>Encurtador é uma ferramenta para encurtar URLs e gerar links curtos
@@ -45,7 +39,7 @@
   </main>
 
 
-
+<script src="script.js"></script>
 </body>
 
 </html>

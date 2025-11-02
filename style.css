@@ -69,13 +69,32 @@ main{
   }
 
   .main-actions__copy{    
-    text-align: center;    
-  
+    
+    /* visibility: hidden; */
+
+    h2{
+      font-size: 1em;
+      
+    }
+
     .main-action__url{
       margin-top: 10px;
       display: flex;
       width: 100%;
-      gap: 10px;
+      gap: 10px;           
+      input{
+        outline: none;
+        /* border:  1px solid #E0F2FE; */
+        text-align: center;
+        border: none;
+
+        color: blue;
+      }
+
+      .btn_copy{
+        visibility: hidden;
+      }
+
     }
 
   }
@@ -108,6 +127,8 @@ main{
 }
 
 .main-paragraph__desciption {
+  padding-top:10px ;
+  border-top: 1px solid #24A7CF ;
   text-align: center;
   font-size: .9em;
   margin-bottom: 20px;
